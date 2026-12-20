@@ -3,7 +3,7 @@ import axios from 'axios';
 import { useAuth } from './AuthContext';
 import AuthModal from './AuthModal';
 
-const API_BASE_URL = 'https://job-portal-qlzj.onrender.com';
+const API_BASE_URL = 'https://job-portal-qlzj.onrender.com/api';
 
 export default function JobDashboard() {
     const { user, token, isAuthenticated, logout } = useAuth();
